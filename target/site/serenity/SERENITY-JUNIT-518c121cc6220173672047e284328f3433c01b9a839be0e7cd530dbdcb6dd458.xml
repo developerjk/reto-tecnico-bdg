@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="4" name="Gestion de usuarios en reqres.in Project API" skipped="0" tests="5" time="4.14" timestamp="2026-06-21 08:09:21"><testcase name="e. Eliminar un usuario y validar que la operacion sea exitosa"><failure message="&#13;&#10;Expected: (&lt;201&gt; or &lt;200&gt;)&#13;&#10;     but: was &lt;403&gt;" type="java.lang.AssertionError">&#13;
+Expected: (&lt;201&gt; or &lt;200&gt;)&#13;
+     but: was &lt;403&gt;</failure><system-err>&#13;
+Expected: (&lt;201&gt; or &lt;200&gt;)&#13;
+     but: was &lt;403&gt;&#13;
+api.stepdefinitions.UsersStepDefinitions.existeUnUsuarioRegistrado(UsersStepDefinitions.java:65)&#13;
+</system-err></testcase><testcase name="a. Listar usuarios y validar que la respuesta contenga al menos un usuario"><failure message="&#13;&#10;Expected: a collection with size a value greater than &lt;0&gt;&#13;&#10;     but: was null" type="java.lang.AssertionError">&#13;
+Expected: a collection with size a value greater than &lt;0&gt;&#13;
+     but: was null</failure><system-err>&#13;
+Expected: a collection with size a value greater than &lt;0&gt;&#13;
+     but: was null&#13;
+api.stepdefinitions.UsersStepDefinitions.laRespuestaDebeContenerAlMenosUnUsuario(UsersStepDefinitions.java:141)&#13;
+</system-err></testcase><testcase name="b. Registrar un nuevo usuario y validar que la respuesta sea la esperada"><failure message="&#13;&#10;Expected: (&lt;201&gt; or &lt;200&gt;)&#13;&#10;     but: was &lt;403&gt;" type="java.lang.AssertionError">&#13;
+Expected: (&lt;201&gt; or &lt;200&gt;)&#13;
+     but: was &lt;403&gt;</failure><system-err>&#13;
+Expected: (&lt;201&gt; or &lt;200&gt;)&#13;
+     but: was &lt;403&gt;&#13;
+api.stepdefinitions.UsersStepDefinitions.elCodigoDeRespuestaDebeSer(UsersStepDefinitions.java:129)&#13;
+</system-err></testcase><testcase name="c. Intentar registrar un usuario sin datos obligatorios y validar el error"/><testcase name="d. Actualizar la informacion de un usuario existente y validar la actualizacion"><failure message="&#13;&#10;Expected: (&lt;201&gt; or &lt;200&gt;)&#13;&#10;     but: was &lt;403&gt;" type="java.lang.AssertionError">&#13;
+Expected: (&lt;201&gt; or &lt;200&gt;)&#13;
+     but: was &lt;403&gt;</failure><system-err>&#13;
+Expected: (&lt;201&gt; or &lt;200&gt;)&#13;
+     but: was &lt;403&gt;&#13;
+api.stepdefinitions.UsersStepDefinitions.existeUnUsuarioRegistrado(UsersStepDefinitions.java:65)&#13;
+</system-err></testcase></testsuite>
